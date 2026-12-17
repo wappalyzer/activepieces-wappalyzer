@@ -1,0 +1,27 @@
+{
+  "name": "@wappalyzer/piece-wappalyzer",
+  "version": "1.0.0",
+  "description": "Official Wappalyzer API v3 integration for Activepieces",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "npm run build && node --test test.cjs",
+    "build": "tsc index.ts --outDir dist --target es2022 --module commonjs --strict --skipLibCheck --esModuleInterop",
+    "prepack": "npm run build"
+  },
+  "author": "Wappalyzer",
+  "homepage": "https://www.wappalyzer.com/docs/api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wappalyzer/activepieces-wappalyzer.git"
+  },
+  "dependencies": {
+    "@activepieces/pieces-framework": "^0.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist"
+  ]
+}
